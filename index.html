@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>90-Day Class 10 CBSE Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app" class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <div class="brand">
+        <h1>90 DAYS</h1>
+        <p class="subtitle">Class 10 • Maths + Science</p>
+      </div>
+      <nav>
+        <ul>
+          <li><button data-nav="home" class="active">Home</button></li>
+          <li><button data-nav="plan">90-Day Plan</button></li>
+          <li><button data-nav="today">Today</button></li>
+          <li><button data-nav="revision">Revision Days</button></li>
+          <li><button data-nav="chapters">Chapters</button></li>
+          <li><button data-nav="progress">Progress</button></li>
+          <li><button data-nav="techniques">Study Techniques</button></li>
+          <li><button data-nav="notes">Notes</button></li>
+          <li><button data-nav="settings">Settings</button></li>
+        </ul>
+      </nav>
+      <div class="sidebar-bottom">
+        <button id="exportBtn">Export Data</button>
+        <input id="importFile" type="file" accept="application/json" style="display:none"/>
+        <button id="importBtn">Import Data</button>
+        <button id="printBtn">Print Planner</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="top-left">
+          <h2 id="plannerTitle">90 DAYS — CLASS 10 STUDY PLANNER</h2>
+          <div class="meta" id="metaSubtitle">Maths + Science • 3 Hours Daily • 16 Aug – 13 Nov 2026</div>
+        </div>
+        <div class="top-right">
+          <div id="todayDate" class="today-date" aria-live="polite"></div>
+        </div>
+      </header>
+
+      <section id="pageContent" class="page-content">
+        <!-- Pages are injected here -->
+      </section>
+    </main>
+  </div>
+
+  <!-- Mobile bottom nav -->
+  <nav class="mobile-nav" role="navigation" aria-label="Mobile navigation">
+    <button data-nav="today">Today</button>
+    <button data-nav="plan">Plan</button>
+    <button data-nav="progress">Progress</button>
+    <button data-nav="notes">Notes</button>
+  </nav>
+
+  <script src="data/study-plan.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
